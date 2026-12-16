@@ -1,0 +1,4 @@
+known-answer: 18 checks, 0 failures
+directed:     52578 checks, 0 failures
+randomized:   252578 checks total, 0 failures
+XQNN TEST PASS

@@ -1,0 +1,13 @@
+config,bench,instret,unit,value,check
+B0,dot product (4 ch x K=1152),35737,instr/MAC,7.7554,PASS
+B0,requantization (4096 outputs),258354,instr/output,63.075,PASS
+B0,pointwise conv 14x14x672->192,206823479,instr/MAC,8.1785,hash=be96d380
+B1,dot product (4 ch x K=1152),17309,instr/MAC,3.7563,PASS
+B1,requantization (4096 outputs),194853,instr/output,47.572,PASS
+B1,pointwise conv 14x14x672->192,103176509,instr/MAC,4.0799,hash=be96d380
+X1,dot product (4 ch x K=1152),1891,instr/MAC,0.4104,PASS
+X1,requantization (4096 outputs),194853,instr/output,47.572,PASS
+X1,pointwise conv 14x14x672->192,11361675,instr/MAC,0.4493,hash=be96d380
+X2,dot product (4 ch x K=1152),1891,instr/MAC,0.4104,PASS
+X2,requantization (4096 outputs),32780,instr/output,8.003,PASS
+X2,pointwise conv 14x14x672->192,9798125,instr/MAC,0.3875,hash=be96d380
